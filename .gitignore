@@ -4,3 +4,20 @@ dist
 ui-shots/
 ahkcheck-out/
 *.tmp
+
+# Local secrets and runtime files
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
