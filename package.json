@@ -1,7 +1,7 @@
 {
   "name": "nexo-ahks",
   "version": "13.0.0",
-  "description": "Nexo Ahks — block-based AutoHotkey v2 script builder",
+  "description": "Nexo Ahks \u2014 block-based AutoHotkey v2 script builder",
   "main": "main.js",
   "author": "Nexoria",
   "scripts": {
@@ -63,7 +63,8 @@
     },
     "linux": {
       "target": "AppImage",
-      "icon": "build/icon.png"
+      "icon": "build/icon.png",
+      "maintainer": "Nexoria <support@nexorealm.org>"
     },
     "fileAssociations": [
       {
